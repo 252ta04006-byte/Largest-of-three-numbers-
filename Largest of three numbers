@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main() {
+    double n1, n2, n3;
+
+    // Prompt user for three values
+    printf("Enter three numbers: ");
+    scanf("%lf %lf %lf", &n1, &n2, &n3);
+
+    // Check if n1 is the greatest
+    if (n1 >= n2 && n1 >= n3) {
+        printf("%.2f is the largest number.\n", n1);
+    }
+    // Check if n2 is the greatest
+    else if (n2 >= n1 && n2 >= n3) {
+        printf("%.2f is the largest number.\n", n2);
+    }
+    // If neither, n3 must be the greatest
+    else {
+        printf("%.2f is the largest number.\n", n3);
+    }
+
+    return 0;
+}
